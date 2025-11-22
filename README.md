@@ -1,5 +1,5 @@
 # 🖥️ Frontend Developer Technical Test – [Frontend Inventory]
-This repository contains the submission for the Frontend Developer Technical Test for GeekGarden.
+This repository contains the submission for the Frontend Developer Technical Test for PT Andiantara Sinergi Hagogoon.
 # 📌 Table of Contents
 - [Tech Stack](#️-tech-stack)
 - [Project Setup](#-project-setup)
